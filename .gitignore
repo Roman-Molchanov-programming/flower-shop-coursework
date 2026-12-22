@@ -1,0 +1,17 @@
+# Build artifacts
+build/
+cmake-build-*/
+*.user
+*.user.*
+.qtc_clangd/
+.cache/
+
+# OS & editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary / generated logs
+*.tmp
+*.log

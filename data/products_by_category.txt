@@ -1,0 +1,32 @@
+CUT_FLOWERS;CF-301;Роза кенийская Avalanche 50 см;5.20;140;1;CUT_FLOWER;Avalanche;Кения;50.0;Срез под углом, вода +2..+4°C
+CUT_FLOWERS;CF-302;Роза эквадорская Red Naomi 60 см;9.40;85;1;CUT_FLOWER;Red Naomi;Эквадор;60.0;Прохладная вода, подкормка для срезанных цветов
+CUT_FLOWERS;CF-303;Пион коралловый Coral Charm;14.50;36;1;CUT_FLOWER;Coral Charm;Нидерланды;45.0;Свежий срез, прохладное содержание без сквозняков
+CUT_FLOWERS;CF-304;Гортензия крупнолистная голубая;13.80;30;1;CUT_FLOWER;Hydrangea Blue;Нидерланды;42.0;Обильное питьё, регулярное опрыскивание соцветий
+CUT_FLOWERS;CF-305;Фрезия махровая белая;5.60;70;1;CUT_FLOWER;Freesia Double White;Нидерланды;38.0;Прохладная вода, ежедневное обновление среза
+CUT_FLOWERS;CF-306;Ирис синий голландский;4.10;95;1;CUT_FLOWER;Iris Hollandica;Нидерланды;50.0;Небольшой уровень прохладной воды
+POTTED_AND_EXOTIC_PLANTS;PE-301;Орхидея Фаленопсис розовая;32.50;22;1;POTTED_PLANT;Phalaenopsis Pink;Нидерланды;55.0;Яркий рассеянный свет, полив раз в 7-10 дней
+POTTED_AND_EXOTIC_PLANTS;PE-302;Фикус каучуконосный Robusta;38.00;14;1;POTTED_PLANT;Ficus Elastica Robusta;Нидерланды;70.0;Рассеянный свет, протирать листья, умеренный полив
+POTTED_AND_EXOTIC_PLANTS;PE-303;Кактус Эхинокактус Грузони;21.00;26;1;SUCCULENT;Echinocactus Grusonii;Нидерланды;18.0;Прямое солнце, редкий полив раз в 2-3 недели
+POTTED_AND_EXOTIC_PLANTS;PE-304;Бонсай Кармона мелколистная;64.00;9;1;BONSAI;Carmona Retusa;Китай;34.0;Светлый подоконник, полив при подсыхании верхнего слоя
+POTTED_AND_EXOTIC_PLANTS;PE-305;Калатея Медальон;26.50;19;1;POTTED_PLANT;Calathea Medallion;Нидерланды;42.0;Полутень, мягкая вода, повышенная влажность
+POTTED_AND_EXOTIC_PLANTS;PE-306;Алоэ Вера;12.50;35;1;SUCCULENT;Aloe Barbadensis;Нидерланды;28.0;Яркий свет, редкий полив, рыхлый дренаж
+DRIED_FLOWERS;DF-301;Лаванда сушёная букетная;6.40;80;1;DRIED_STABILIZED;Lavandula Angustifolia;Франция;38.0;Сухое помещение, беречь от сырости и прямых лучей
+DRIED_FLOWERS;DF-302;Статица (кермек) сиреневая;5.10;90;1;DRIED_STABILIZED;Limonium Sinuatum;Беларусь;45.0;Не требует воды, хранить в сухом месте
+DRIED_FLOWERS;DF-303;Роза стабилизированная кремовая в бутоне;9.90;55;1;DRIED_STABILIZED;Rosa Stabilized Cream;Эквадор;30.0;Без воды и влаги, температура +15..+25°C
+DRIED_FLOWERS;DF-304;Ковыль декоративный серебристый;4.90;100;1;DRIED_STABILIZED;Stipa Tenuissima;Германия;50.0;Сухое место, аккуратное обращение с метёлками
+DRIED_FLOWERS;DF-305;Пшеница отбеленная сноп/пучок;4.30;75;1;DRIED_STABILIZED;Triticum Aestivum;Беларусь;55.0;Сухой воздух, беречь от влажности
+POTS_AND_VASES;PV-301;Ваза стеклянная конусная;18.50;30;0;CUT_FLOWER;;;;;VASE;Прозрачное стекло;Ø14 см, выс. 26 см
+POTS_AND_VASES;PV-302;Кашпо керамическое «Терракота»;15.80;34;0;CUT_FLOWER;;;;;POT_CACHEPOT;Матовая керамика;Ø13 см, выс. 13 см
+POTS_AND_VASES;PV-303;Ваза керамическая «Кувшин» матовая;24.00;18;0;CUT_FLOWER;;;;;VASE;Керамика;Ø15 см, выс. 24 см
+POTS_AND_VASES;PV-304;Горшок цветочный с поддоном графит;9.80;50;0;CUT_FLOWER;;;;;POT_CACHEPOT;Усиленный пластик;Ø17 см, 2.0 л
+POTS_AND_VASES;PV-305;Ваза стеклянная шар флорариум;22.50;16;0;CUT_FLOWER;;;;;VASE;Боросиликатное стекло;Ø18 см
+CARE_AND_SOIL;CS-301;Грунт для суккулентов и кактусов;6.50;55;0;CUT_FLOWER;;;;;SOIL_DRAINAGE;Песок, цеолит, торф, перлит;3 л
+CARE_AND_SOIL;CS-302;Подкормка для срезанных цветов саше;1.50;220;0;CUT_FLOWER;;;;;FERTILIZER_PRESERVATIVE;Питательный раствор и антибактериальный агент;5 г
+CARE_AND_SOIL;CS-303;Дренаж цеолитовый природный;5.40;70;0;CUT_FLOWER;;;;;SOIL_DRAINAGE;Природный цеолит фракция 4-8 мм;2 л
+CARE_AND_SOIL;CS-304;Удобрение пролонгированное в палочках;7.80;45;0;CUT_FLOWER;;;;;FERTILIZER_PRESERVATIVE;Комплекс макро- и микроэлементов;20 шт.
+CARE_AND_SOIL;CS-305;Секатор флористический с прямым лезвием;19.50;20;0;CUT_FLOWER;;;;;WATERING_TOOLS;Углеродистая сталь, эргономичные ручки;18 см
+PACKAGING_AND_RIBBONS;PK-301;Лента репсовая бежевая 20 мм;2.10;150;0;CUT_FLOWER;;;;;RIBBON_PACKAGING;Репсовая лента;20 мм x 20 м
+PACKAGING_AND_RIBBONS;PK-302;Бумага тишью лавандовая;1.35;160;0;CUT_FLOWER;;;;;RIBBON_PACKAGING;Тонкая упаковочная бумага;50x70 см
+PACKAGING_AND_RIBBONS;PK-303;Коробка-сумочка подарочная «Пастель»;6.90;52;0;CUT_FLOWER;;;;;RIBBON_PACKAGING;Ламинированный картон, ручки-шнурки;20x12x22 см
+PACKAGING_AND_RIBBONS;PK-304;Плёнка прозрачная слюда рулон;3.20;65;0;CUT_FLOWER;;;;;RIBBON_PACKAGING;Прозрачная плёнка;70 см x 15 м
+PACKAGING_AND_RIBBONS;PK-305;Лента атласная пудровая 12 мм;1.80;175;0;CUT_FLOWER;;;;;RIBBON_PACKAGING;Атласная лента;12 мм x 25 м

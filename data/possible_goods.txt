@@ -1,0 +1,27 @@
+CUT_FLOWERS;CF-301;Роза кенийская Avalanche 50 см;5.20;1;CUT_FLOWER;Avalanche;Кения;50.0;Срез под углом, вода +2..+4°C;RIBBON_PACKAGING;;
+CUT_FLOWERS;CF-302;Роза эквадорская Red Naomi 60 см;9.40;1;CUT_FLOWER;Red Naomi;Эквадор;60.0;Прохладная вода, подкормка;RIBBON_PACKAGING;;
+CUT_FLOWERS;CF-303;Пион коралловый Coral Charm;14.50;1;CUT_FLOWER;Coral Charm;Нидерланды;45.0;Свежий срез, прохладное содержание;RIBBON_PACKAGING;;
+CUT_FLOWERS;CF-304;Гортензия крупнолистная голубая;13.80;1;CUT_FLOWER;Hydrangea Blue;Нидерланды;42.0;Обильное питьё, опрыскивание соцветий;RIBBON_PACKAGING;;
+CUT_FLOWERS;CF-305;Фрезия махровая белая;5.60;1;CUT_FLOWER;Freesia Double White;Нидерланды;38.0;Прохладная вода, обновление среза;RIBBON_PACKAGING;;
+CUT_FLOWERS;CF-306;Ирис синий голландский;4.10;1;CUT_FLOWER;Iris Hollandica;Нидерланды;50.0;Небольшой уровень прохладной воды;RIBBON_PACKAGING;;
+POTTED_AND_EXOTIC_PLANTS;PE-301;Орхидея Фаленопсис розовая;32.50;1;POTTED_PLANT;Phalaenopsis Pink;Нидерланды;55.0;Яркий рассеянный свет, полив раз в 7-10 дней;RIBBON_PACKAGING;;
+POTTED_AND_EXOTIC_PLANTS;PE-302;Фикус каучуконосный Robusta;38.00;1;POTTED_PLANT;Ficus Elastica Robusta;Нидерланды;70.0;Рассеянный свет, протирать листья;RIBBON_PACKAGING;;
+POTTED_AND_EXOTIC_PLANTS;PE-303;Кактус Эхинокактус Грузони;21.00;1;SUCCULENT;Echinocactus Grusonii;Нидерланды;18.0;Прямое солнце, редкий полив;RIBBON_PACKAGING;;
+POTTED_AND_EXOTIC_PLANTS;PE-304;Бонсай Кармона мелколистная;64.00;1;BONSAI;Carmona Retusa;Китай;34.0;Светлый подоконник, умеренный полив;RIBBON_PACKAGING;;
+POTTED_AND_EXOTIC_PLANTS;PE-305;Калатея Медальон;26.50;1;POTTED_PLANT;Calathea Medallion;Нидерланды;42.0;Полутень, мягкая вода, влажность;RIBBON_PACKAGING;;
+DRIED_FLOWERS;DF-301;Лаванда сушёная букетная;6.40;1;DRIED_STABILIZED;Lavandula Angustifolia;Франция;38.0;Сухое помещение, беречь от сырости;RIBBON_PACKAGING;;
+DRIED_FLOWERS;DF-302;Статица (кермек) сиреневая;5.10;1;DRIED_STABILIZED;Limonium Sinuatum;Беларусь;45.0;Не требует воды, сухое место;RIBBON_PACKAGING;;
+DRIED_FLOWERS;DF-303;Роза стабилизированная кремовая;9.90;1;DRIED_STABILIZED;Rosa Stabilized Cream;Эквадор;30.0;Без воды и влаги, +15..+25°C;RIBBON_PACKAGING;;
+DRIED_FLOWERS;DF-304;Ковыль декоративный серебристый;4.90;1;DRIED_STABILIZED;Stipa Tenuissima;Германия;50.0;Сухое место, бережное обращение;RIBBON_PACKAGING;;
+POTS_AND_VASES;PV-301;Ваза стеклянная конусная;18.50;0;CUT_FLOWER;;;;;VASE;Прозрачное стекло;Ø14 см, выс. 26 см
+POTS_AND_VASES;PV-302;Кашпо керамическое «Терракота»;15.80;0;CUT_FLOWER;;;;;POT_CACHEPOT;Матовая керамика;Ø13 см, выс. 13 см
+POTS_AND_VASES;PV-303;Ваза керамическая «Кувшин» матовая;24.00;0;CUT_FLOWER;;;;;VASE;Керамика;Ø15 см, выс. 24 см
+POTS_AND_VASES;PV-304;Горшок цветочный с поддоном графит;9.80;0;CUT_FLOWER;;;;;POT_CACHEPOT;Усиленный пластик;Ø17 см, 2.0 л
+CARE_AND_SOIL;CS-301;Грунт для суккулентов и кактусов;6.50;0;CUT_FLOWER;;;;;SOIL_DRAINAGE;Песок, цеолит, торф, перлит;3 л
+CARE_AND_SOIL;CS-302;Подкормка для срезанных цветов саше;1.50;0;CUT_FLOWER;;;;;FERTILIZER_PRESERVATIVE;Питательный раствор и антибактериальный агент;5 г
+CARE_AND_SOIL;CS-303;Дренаж цеолитовый природный;5.40;0;CUT_FLOWER;;;;;SOIL_DRAINAGE;Природный цеолит фракция 4-8 мм;2 л
+CARE_AND_SOIL;CS-304;Секатор флористический с прямым лезвием;19.50;0;CUT_FLOWER;;;;;WATERING_TOOLS;Углеродистая сталь;18 см
+PACKAGING_AND_RIBBONS;PK-301;Лента репсовая бежевая 20 мм;2.10;0;CUT_FLOWER;;;;;RIBBON_PACKAGING;Репсовая лента;20 мм x 20 м
+PACKAGING_AND_RIBBONS;PK-302;Бумага тишью лавандовая;1.35;0;CUT_FLOWER;;;;;RIBBON_PACKAGING;Тонкая упаковочная бумага;50x70 см
+PACKAGING_AND_RIBBONS;PK-303;Коробка-сумочка подарочная «Пастель»;6.90;0;CUT_FLOWER;;;;;RIBBON_PACKAGING;Ламинированный картон;20x12x22 см
+PACKAGING_AND_RIBBONS;PK-304;Лента атласная пудровая 12 мм;1.80;0;CUT_FLOWER;;;;;RIBBON_PACKAGING;Атласная лента;12 мм x 25 м
